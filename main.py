@@ -1,6 +1,6 @@
-print("Hello Git! This is my Python project - Denzelmy-git-lab")
+print("This is feature 1 python")
 
-def greet_user():
-    print("Welcome to the main branch!")
+def feature_one():
+    print("Feature 1 is working! This feature was created in the feature-1 branch.")
 
-greet_user()
+feature_one()
